@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chat Room</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="light">
+  <div class="chat-box">
+    <!-- HEADER -->
+    <div class="chat-header">
+      <div id="userDisplay">Loading...</div>
+      <button class="gear-btn" onclick="toggleMenu()">⚙️</button>
+    </div>
+
+    <!-- MESSAGES AREA -->
+    <div id="messages"></div>
+
+    <!-- MENU PANEL -->
+    <div id="menuPanel" class="menu hidden">
+      <button onclick="setTheme('light')">☀️ Mode Terang</button>
+      <button onclick="setTheme('dark')">🌙 Mode Gelap</button>
+      <button class="danger" onclick="clearChat()">🗑️ Hapus Semua Chat</button>
+      <button class="logout-btn" onclick="logout()">🚪 Keluar</button>
+    </div>
+
+    <!-- INPUT AREA -->
+    <div class="chat-input">
+      <input type="text" id="message" placeholder="Ketik pesan..." autocomplete="off" />
+      <button onclick="sendMessage()">Kirim</button>
+    </div>
+  </div>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<meta name="viewport"
+      content="width=device-width,
+               initial-scale=1.0,
+               maximum-scale=1.0,
+               user-scalable=no">

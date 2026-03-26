@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Welcome</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .welcome-box {
+      text-align: center;
+      color: white;
+      animation: pop 0.5s ease;
+    }
+
+    .welcome-box h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .welcome-box p {
+      opacity: 0.8;
+      margin-bottom: 25px;
+    }
+
+    .welcome-box button {
+      padding: 14px 25px;
+      border-radius: 14px;
+      border: none;
+      background: white;
+      color: #6366f1;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .welcome-box button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="welcome-box">
+    <h1>👋 Welcome to My Chat</h1>
+    <p>Ngobrol santai, realtime, dan seru!</p>
+
+    <button onclick="startApp()">Masuk</button>
+  </div>
+
+  <script>
+    function startApp() {
+      const currentUser = localStorage.getItem("chatUser");
+      if (currentUser) {
+        // Jika sudah login, langsung ke chat
+        window.location.href = "chat.html";
+      } else {
+        // Belum login, ke halaman login/register
+        window.location.href = "index.html";
+      }
+    }
+  </script>
+</body>
+</html>
